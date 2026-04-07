@@ -1,0 +1,10 @@
+GET http://localhost:5000/search
+###
+
+GET http://localhost:5000/search?q=chair
+###
+
+GET http://localhost:5000/search?category=Furniture
+###
+
+GET http://localhost:5000/search?minPrice=250&maxPrice=150
